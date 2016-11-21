@@ -1,7 +1,7 @@
 ★★★★★★★★★Change Log★★★★★★★★★
 
 V 0.0.2 
-* Added Images 
+* Added Screen Shots
 
 V 0.0.1
 
