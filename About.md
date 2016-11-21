@@ -1,0 +1,1 @@
+I started this Project one day because I got bored and wanted something to do in my free time! The purpose of this script is to help non Linux people install common stuff that will help make there experience better. 
