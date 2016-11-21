@@ -8,7 +8,7 @@
 ★★★★★★★★★Later On★★★★★★★★★
 
  Create a main menu with all the other menus inside it!
-   * Main menu
-*      Easy install
+   * Main Menu
+*      Easy Install
 *      Easy Clean Up ( coming soon)
 *      System Info (coming soon)
